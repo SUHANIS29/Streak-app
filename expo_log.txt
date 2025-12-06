@@ -1,0 +1,4 @@
+Starting project at C:\Users\DEMO\Desktop\periscope
+Starting Metro Bundler
+Tunnel connected.
+Tunnel ready.
